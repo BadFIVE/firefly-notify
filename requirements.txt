@@ -1,0 +1,7 @@
+pygame-ce
+numpy
+pywin32
+win11toast
+keyboard
+pystray
+pillow

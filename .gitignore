@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+build/
+dist/
+*.spec
+build312/
+
+# Personal settings 
+settings.json
+reminders.json
+
+# Virtual
+venv/
+build_env/
+
+# PyInstaller 
+_MEI*/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Sys
+Thumbs.db
+.DS_Store
